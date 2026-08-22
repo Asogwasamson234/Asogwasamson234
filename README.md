@@ -7,8 +7,8 @@ Driven AI Engineer passionate about building intelligent systems, Machine Learni
 
 ### 🌐 Portfolio & Socials
 - **Portfolio:** [asogwa-samson.vercel.app](https://asogwa-samson.vercel.app)
-- **LinkedIn:** [Insert your LinkedIn Link]
-- **Contact:** [Insert your Email]
+- **LinkedIn:** https://www.linkedin.com/in/asogwa-samson-838089368
+- **Contact:** samsoncah
 
 ---
 
