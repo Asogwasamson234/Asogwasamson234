@@ -1,31 +1,53 @@
-## My name is Asogwa Samson
-### I'm an AI Enginer
+# Hi there, I'm Asogwa Samson 
+### AI Engineer & Python Developer
 
-<!--
-**Asogwasamson234/Asogwasamson234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Driven AI Engineer passionate about building intelligent systems, Machine Learning pipelines, and scalable software solutions. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌐 Portfolio & Socials
+- **Portfolio:** [asogwa-samson.vercel.app](https://asogwa-samson.vercel.app)
+- **LinkedIn:** [Insert your LinkedIn Link]
+- **Contact:** [Insert your Email]
 
-## Professional Certifications
+---
 
-<p align="center">
-  <a href="https://your-certification-link.com">
-    <img src="https://path-to-your-badge-image.png" width="120" alt="SnowPro Core Badge" />
+### 🚀 About Me
+- 🔭 **Currently working on:** Building autonomous AI agents and ML models.
+- 🌱 **Learning & Exploring:** MLOps, Deep Learning architectures, and scalable cloud deployments.
+- 💬 **Ask me about:** Python, Machine Learning, Data Structures, and AI pipelines.
+
+---
+
+### 🛠️ Tech Stack
+- **Languages:** Python
+- **AI / ML:** PyTorch, TensorFlow, Scikit-Learn, Pandas, NumPy
+- **Developer Tools:** Git, GitHub, VS Code, PyCharm
+
+---
+
+## 🏆 Professional Certifications
+
+<p align="left">
+  <!-- Certificate 1 -->
+  <a href="INSERT_CERTIFICATE_1_URL">
+    <img src="./images/cert1.png" width="130" alt="Certificate 1" />
   </a>
-  <a href="https://your-certification-link.com">
-    <img src="https://path-to-your-badge-image.png" width="120" alt="GCP Data Engineer Badge" />
+  &nbsp;&nbsp;
+  <!-- Certificate 2 -->
+  <a href="INSERT_CERTIFICATE_2_URL">
+    <img src="./images/cert2.png" width="130" alt="Certificate 2" />
   </a>
-  <a href="https://your-certification-link.com">
-    <img src="https://path-to-your-badge-image.png" width="120" alt="Azure Fundamentals Badge" />
+  &nbsp;&nbsp;
+  <!-- Certificate 3 -->
+  <a href="INSERT_CERTIFICATE_3_URL">
+    <img src="./images/cert3.png" width="130" alt="Certificate 3" />
+  </a>
+  &nbsp;&nbsp;
+  <!-- Certificate 4 -->
+  <a href="INSERT_CERTIFICATE_4_URL">
+    <img src="./images/cert4.png" width="130" alt="Certificate 4" />
   </a>
 </p>
+
+<!-- To add another row of certifications, duplicate the <p align="left"> section above -->
