@@ -5,21 +5,14 @@ Driven AI Engineer passionate about building intelligent systems, Machine Learni
 
 ---
 
-### 🌐 Portfolio & Socials
-- **Portfolio:** [asogwa-samson.vercel.app](https://asogwa-samson.vercel.app)
-- **LinkedIn:** https://www.linkedin.com/in/asogwa-samson-838089368
-- **Contact:** samsoncah
+### About Me
+- **Currently working on:** Building autonomous AI agents and ML models.
+- **Learning & Exploring:** MLOps, Deep Learning architectures, and scalable cloud deployments.
+- **Ask me about:** Python, Machine Learning, Data Structures, and AI pipelines.
 
 ---
 
-### 🚀 About Me
-- 🔭 **Currently working on:** Building autonomous AI agents and ML models.
-- 🌱 **Learning & Exploring:** MLOps, Deep Learning architectures, and scalable cloud deployments.
-- 💬 **Ask me about:** Python, Machine Learning, Data Structures, and AI pipelines.
-
----
-
-### 🛠️ Tech Stack
+### Tech Stack
 - **Languages:** Python
 - **AI / ML:** PyTorch, TensorFlow, Scikit-Learn, Pandas, NumPy
 - **Developer Tools:** Git, GitHub, VS Code, PyCharm
