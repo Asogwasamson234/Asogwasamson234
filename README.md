@@ -1,19 +1,47 @@
-# Samson Asogwa
+# Samson Chiagozie Asogwa
 
-**AI Engineer** building practical LLM applications, intelligent agents, and machine-learning systems.
+**AI Engineer** focused on building production-ready AI systems, intelligent agents, and machine-learning applications.
 
-I work across retrieval-augmented generation (RAG), model orchestration, evaluation, and API development—turning AI ideas into reliable software.
+I design and develop retrieval-augmented generation workflows, large language model applications, local model orchestration, and practical predictive systems. My work combines applied artificial intelligence with strong software engineering so research ideas can become reliable, usable products.
 
-### Focus
+## What I Work With
 
-`Python` · `PyTorch` · `LangChain` · `LangGraph` · `FastAPI` · `Hugging Face` · `TypeScript`
+- **Languages:** Python, SQL, TypeScript, Java
+- **AI and machine learning:** PyTorch, TensorFlow, Scikit-Learn, Hugging Face, LangChain, LangGraph
+- **Application development:** FastAPI, REST APIs, Docker, Git, Jupyter Notebook
+- **AI engineering:** RAG, prompt engineering, NLP, computer vision, predictive modeling, agent workflows
+- **Data:** Pandas, NumPy, exploratory analysis, data visualization, data cleaning
 
-### Selected work
+## Current Focus
 
-- [Distill](https://github.com/Asogwasamson234/distill) — An installable AI email assistant that turns inboxes into focused briefings, highlights actions, and helps draft replies.
-- [Loan Qualification Program](https://github.com/Asogwasamson234/Loan_Qualification_Program) — A machine-learning pipeline for loan eligibility and risk assessment.
-- [Portfolio](https://asogwa-samson.vercel.app) — More projects and experience.
+- Building RAG systems and LLM workflows grounded in useful, verifiable outputs
+- Developing autonomous and tool-using AI agents
+- Deploying machine-learning APIs and intelligent applications
+- Connecting model capabilities with reliable software delivery
+- Improving evaluation, maintainability, and documentation in AI projects
 
-### Connect
+## Featured Areas
 
-[LinkedIn](https://linkedin.com/in/samson-chiagozie) · [WhatsApp](https://wa.me/2347078550832) · [Email](mailto:samsonchiagozie63@gmail.com)
+My projects include email intelligence, loan qualification, trading analysis, natural language processing, computer vision, spam detection, and local language models. I prefer systems that solve a clear problem, expose measurable outcomes, and remain practical to maintain.
+
+You can explore my complete work, experience, and live applications through my [portfolio](https://asogwa-samson.vercel.app).
+
+## Certifications
+
+| Certificate | Issuing organization |
+|---|---|
+| Introduction to Modern AI | Cisco Networking Academy |
+| Google Cloud Training | Google Cloud / Coursera |
+| Responsible AI | Microsoft Learn / MTN |
+| Boost Your Productivity with Copilot | Microsoft Learn / MTN |
+| Generative AI | Microsoft Learn / MTN |
+| AI Basics | Microsoft Learn / MTN |
+| AI for All | Microsoft Learn / MTN |
+| Internet Search and Beyond | Microsoft Learn / MTN |
+
+## Connect
+
+- [Portfolio](https://asogwa-samson.vercel.app)
+- [LinkedIn](https://linkedin.com/in/samson-chiagozie)
+- [WhatsApp](https://wa.me/2347078550832)
+- [Email](mailto:samsonchiagozie63@gmail.com)
